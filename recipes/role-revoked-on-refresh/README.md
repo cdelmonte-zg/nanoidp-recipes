@@ -16,22 +16,21 @@ into another project as it is.
 
 ## Take the recipe and run it
 
-Download this folder from the tag `v2`, install what it needs, run the test:
+Download this folder from the tag `v3`, install what it needs, run the test:
 
 ```bash
 curl -fsSL -o nanoidp-recipes.tar.gz \
-  https://github.com/cdelmonte-zg/nanoidp-recipes/archive/refs/tags/v2.tar.gz
+  https://github.com/cdelmonte-zg/nanoidp-recipes/archive/refs/tags/v3.tar.gz
 tar -xzf nanoidp-recipes.tar.gz --strip-components=2 \
-  nanoidp-recipes-2/recipes/role-revoked-on-refresh
+  nanoidp-recipes-3/recipes/role-revoked-on-refresh
 cd role-revoked-on-refresh
-pip install "nanoidp>=3.6.0rc1" pytest requests pyyaml
+pip install "nanoidp>=3.6.0" pytest requests pyyaml
 pytest -v
 ```
 
 Nothing has to be running. The test starts NanoIDP on port 8000 with
 `settings.yaml` and `users.yaml`, and stops it at the end. Scenarios need
-NanoIDP 3.6.0; until that release is final, the requirement above names its
-release candidate.
+NanoIDP 3.6.0 or later.
 
 ## Only arm the scenario
 
@@ -41,7 +40,7 @@ tests:
 
 ```bash
 curl -fsSL -o scenario.json \
-  https://raw.githubusercontent.com/cdelmonte-zg/nanoidp-recipes/v2/recipes/role-revoked-on-refresh/scenario.json \
+  https://raw.githubusercontent.com/cdelmonte-zg/nanoidp-recipes/v3/recipes/role-revoked-on-refresh/scenario.json \
   && curl -sS --fail-with-body -X POST http://localhost:8000/api/runtime/scenarios \
        -H 'Content-Type: application/json' -d @scenario.json
 ```

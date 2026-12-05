@@ -1,7 +1,5 @@
-# Scenarios ship with NanoIDP 3.6.0. Until the final release this line names
-# the release candidate, which also lets pip pick a pre-release; afterwards
-# it becomes nanoidp>=3.6.0
-nanoidp>=3.6.0rc1
+# Scenarios ship with NanoIDP 3.6.0
+nanoidp>=3.6.0
 # The MCP client of scenario-armed-by-an-agent; NanoIDP installs it too
 mcp
 pytest
