@@ -53,9 +53,8 @@ as a check before it is merged.
 
 ## Requirements
 
-Python 3.10 or later. The scenario recipes need NanoIDP 3.6.0 or later;
-until the final release, `requirements.txt` installs its release candidate
-from PyPI.
+Python 3.10 or later. The scenario recipes need NanoIDP 3.6.0 or later,
+which `requirements.txt` installs from PyPI.
 
 ## Layout
 
